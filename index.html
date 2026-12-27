@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Littlest Pet Shop collection</title>
+<title>Evidence of my littlest pet shop collection</title>
 <style>
-  /* Barvy stránky: tady si je můžete změnit */
-  :root { color-scheme: dark; --pozadi:#0D0404; --hrany:#7A4C4E; --nadpis:#B3242C; --text:#F3E9E9; }
-  body { margin:0; padding:20px; background:var(--pozadi); color:var(--text); font-family:"Trebuchet MS", Verdana, sans-serif; }
+  #cislo::placeholder { color: #f8606c; }
+  :root { color-scheme: dark; --pozadi:#000000; --hrany:#d0b3ab; --nadpis:#f8606c; --text:#d0b3ab; }
+  body { margin:0; padding:20px; background:var(--pozadi); color:var(--text); font-family:"big caslon", Verdana, sans-serif; }
   main { max-width:900px; margin:auto; }
-  h1 { color:var(--nadpis); text-align:center; }
+  h1 { color:var(--nadpis); text-align:center; font-family:"arial black"}
   input, button { font:inherit; padding:8px; border:2px solid var(--hrany); border-radius:4px; background:var(--pozadi); color:var(--text); }
   button { cursor:pointer; }
   form { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
@@ -23,7 +23,6 @@
 <main>
   <h1>Evidence of my Littlest Pet Shop collection</h1>
 
-  <!-- Formulář na přidání figurky -->
   <form id="formular">
     <input id="cislo" placeholder="Číslo figurky">
     <input id="jmeno" placeholder="Popis" required>
